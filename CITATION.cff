@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this note and its verification code using the metadata below."
+type: software
+title: "A quartic family with k = 9/7"
+authors:
+  - family-names: "Mićić"
+    given-names: "Nenad"
+    orcid: "https://orcid.org/0009-0005-6816-8621"
+repository-code: "https://github.com/nmicic/quartic-family-9-7"
+license: Apache-2.0
+abstract: >-
+  A proof and exact arithmetic verification of infinitely many primitive
+  nonzero integer solutions of a^4+b^4+c^4+d^4=e^4 subject to
+  343(e-a)=729(b+c+d), using the construction of Veselovac and Piezas.
+keywords:
+  - Diophantine equations
+  - sums of fourth powers
+  - elliptic curves
+  - computational number theory
