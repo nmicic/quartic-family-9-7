@@ -1,6 +1,6 @@
 # A quartic family with k = 9/7
 
-**Nenad Mićić**
+**Nenad Mićić** · [Zenodo v1.0.0 · DOI: 10.5281/zenodo.25508006](https://doi.org/10.5281/zenodo.25508006)
 
 There are infinitely many primitive integer solutions with nonzero coordinates and
 positive $e$ satisfying both
